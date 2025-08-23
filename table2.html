@@ -3,9 +3,112 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Class Time Table</title>
+    <style>
+        .t1{
+            text-transform: uppercase;
+            border-collapse: separate;
+            text-align: center;
+        }
+        .ln{
+            writing-mode:vertical-rl;
+            text-orientation: upright;
+            font-weight: bold;
+        }
+        .cc{
+            font-size: large;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .seminar{
+            font-weight: bold;
+        }
+        .lab{
+            font-weight: bold;
+        }
+        .s1{
+            color: blue;
+            font-size: small;
+        }
+        .s2{
+            color: orange;
+        }
+        .s4{
+            color: green;
+        }
+    </style>
 </head>
 <body>
-    
+    <table border="1" class="t1">
+        <caption>S 104 - Class Time Table</caption>
+        <tr>
+            <th></th>
+            <th>9:20 - 10:10</th>
+            <th>10:10 - 11:00</th>
+            <th>11:10 - 12:00</th>
+            <th>12:00 - 12:50</th>
+            <th>12:50 - 1:40</th>
+            <th>1:50 - 2:40</th>
+            <th>2:50 - 3:40</th>
+            <th>3:50 - 4:40</th>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>---</td>
+            <td class="s1">sub1</td>
+            <td class="s2">sub2</td>
+            <td>sub3</td>
+            <td rowspan="6" class="ln">lunch</td>
+            <td class="s4">sub4</td>
+            <td>sub5</td>
+            <td class="cc">counselling class</td>
+        </tr>
+        <tr>
+            <td>Tuesday</td>
+            <td class="s1">sub1</td>
+            <td class="s2">sub2</td>
+            <td>sub3</td>
+            <td>---</td>
+            <td class="s2">sub2</td>
+            <td class="s2">sub2</td>
+            <td>LIBRARY</td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td class="s1">sub1</td>
+            <td class="s2">sub2</td>
+            <td>swa</td>
+            <td>---</td>
+            <td colspan="3" class="lab">Lab</td>
+        </tr>
+        <tr>
+            <td>Thursday</td>
+            <td class="s1">sub1</td>
+            <td class="s2">sub2</td>
+            <td>sub3</td>
+            <td>---</td>
+            <td class="s2">sub2</td>
+            <td class="s2">sub2</td>
+            <td>LIBRARY</td>
+        </tr>
+        <tr>
+            <td>Friday</td>
+            <td class="s1">sub1</td>
+            <td class="s2">sub2</td>
+            <td>sub3</td>
+            <td>---</td>
+            <td class="s4">sub4</td>
+            <td class="s5">sub5</td>
+            <td>LIBRARY</td>
+        </tr>
+        <tr>
+            <td>Saturday</td>
+            <td>---</td>
+            <td colspan="3" class="seminar">seminar</td>
+            <td class="s4">sub4</td>
+            <td class="s5">sub5</td>
+            <td>LIBRARY</td>
+        </tr>
+    </table>
 </body>
 </html>

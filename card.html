@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Card Demo</title>
+</head>
+<style>
+    .title{
+        background-color: black;
+        color: white;
+        padding: 10px;
+        max-width: 500px;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        margin: 0 auto;
+        border-radius: 4px;
+    }
+    h2{
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    .container{
+        display: flex;
+        justify-content: space-around;
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 20px;
+    }
+    .card{
+        background-color:black;
+        color: white;
+        padding: 20px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        flex: 1 1 250px;
+        max-width: 300px;
+        min-height: 300px;
+        text-align: center;
+        flex-direction: column;
+    }
+    .card h3{
+        text-align: center;
+    }
+    .card p{
+        flex-grow: 1;
+        text-align: justify;
+    }
+    button{
+        padding: 15px;
+        background-color: rgb(3, 149, 253);
+        color: white;
+        border-radius: 3px;
+        border:none;
+        cursor: pointer;
+
+    }
+    body{
+        background-image: url('4882066.jpg');
+        font-family: Arial, sans-serif;
+    }
+</style>
+<body>
+    <div class="title">
+        <h2>Responsive Flexbox Cards</h2>
+    </div>
+    <div class="container">
+        <div class="card">
+            <h3>Card1</h3>
+            <p>This is a simple card with simple content.A paragraph is a distinct unit of writing, composed of one or more sentences, that focuses on a single idea or topic. It's a way to organize and structure written work, making it easier for readers to follow the author's train of thought. Paragraphs typically start with an indentation, though this is not a strict rule in all writing systems. 
+</p>
+            <button class="button">Learn More</button>
+        </div>
+        <div class="card">
+            <h3>Card2</h3>
+            <p>Paragraphs can include a topic sentence that introduces the main idea, supporting sentences that provide details and examples, and a concluding or transition sentence that links to the next paragraph.Paragraphs help break down long pieces of writing into manageable chunks, improving readability.</p>
+            <button class="button">Learn More</button>
+        </div>
+        <div class="card">
+            <h3>Card3</h3>
+            <p>A text can be written materials, such as books, magazines, newspapers, or online content. But it can also be other things, those that we may not associate with standard text. Text could be movies, scripts, paintings, songs, political cartoons, advertisements and maps.</p>
+            <button class="button">Learn More</button>
+        </div>
+    </div>
+</body>
+</html>

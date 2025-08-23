@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Demo</title>
+</head>
+<style>
+    .container{
+        display: grid;
+        grid-row: 10% 80% 10%;
+        grid-column: 35% 30% 30%;
+        height: 100vh;
+    }
+    .hd{
+        grid-row: 1/2;
+        grid-column: 1/4;
+        background-color: #ff3700;
+
+    }
+    .lt{
+        grid-row: 2/3;
+        grid-column: 3/4;
+        background-color: #ff9100;
+    }
+    .m{
+        grid-row: 2/3;
+        grid-column: 2/3;
+        background-color: #6bf800;
+    }
+    .rt{
+        grid-row: 2/3;
+        grid-column: 3/4;
+        background-color: #00bfa5;
+    }
+    .ft{
+        grid-row: 3/4;
+        grid-column: 1/4;
+        background-color: #007bff;
+        
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="hd">Header</div>
+        <div class="lt">Left Side Bar</div>
+        <div class="m" >Main</div>
+        <div class="rt">Right Side Bar</div>
+        <div class="ft">Footer</div>
+    </div>
+</body>
+</html>

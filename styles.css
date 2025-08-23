@@ -1,7 +1,36 @@
-body{
-    background-color: black;
-    text-align: center;
-}
-.head{
-    color : rgb(255, 255, 255);
-}
+nav{
+        background-color: red;
+        padding: 20px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .img{
+        width: 300px;
+        border-radius: 5px;
+    }
+    .title{
+        margin-right: 0px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        color:white;
+    }
+    
+    .links{
+        gap: 20px;
+        display: flex;
+        justify-content: space-around;
+    }
+    body{
+        margin:0;
+    }
+    @media(max-width: 600px) {
+        .nav{
+            flex-direction: column;
+            text-align: center;
+        }
+    }
+    .home,.about,.sign{
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+    }

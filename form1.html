@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign In Portal</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-image: url('japan-background-digital-art.jpg');
+      background-size: cover;
+      background-position: center;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding-top: 8vh;
+    }
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      background-color: rgb(21, 247, 221);
+      height: 8vh;
+      width: 100%;
+    }
+    .home,.product,.contact,.help {
+      color: purple;
+      background-color: orange;
+      text-decoration: none;
+      padding: 20px 20px;
+      border-radius: 5px;
+      font-size: 20px;
+      font-weight: bold;
+      border-color: yellow;
+      border-width: 2px;
+      border-style: solid;
+    }
+    .box {
+      background-color: black;
+      color: white;
+      border-radius: 10px;
+      padding: 60px;
+      text-align: center;
+      width: 100%;
+      max-width: 500px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+    }
+    .sign {
+      margin-bottom: 30px;
+      font-size: 50px;
+      color: rgb(0, 250, 208);
+    }
+    button {
+      border-radius: 10px;
+      background-color: #4CAF50;
+      font-size: large;
+      padding: 10px 20px;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: red;
+    }
+    input[type="text"],
+    input[type="password"] {
+      width: 80%;     
+      padding: 10px;
+      margin: 5px 0;
+      border-radius: 5px;
+      border: none;
+    }
+    input[type="checkbox"] {
+      margin-right: 10px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    .home:hover,
+    .product:hover,
+    .contact:hover,
+    .help:hover {
+      background-color: red;
+    }
+      
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="" class="home">Home</a>
+    <a href="" class="product">Product</a>
+    <a href="" class="contact">Contact</a>
+    <a href="" class="help">Help</a>
+  </nav>
+
+  <div class="box">
+    <h1 class="sign">Sign In</h1>
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" required placeholder="Enter username" />
+    
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required placeholder="Enter password" />
+    
+    <br><br>
+    <a href="#">Terms and Conditions</a>
+    <br><br>
+    <label for="terms"></label>
+    <input type="checkbox" id="terms" name="terms" required />I agree to the terms and conditions
+    <br><br>
+    <button>Click Me</button>
+  </div>
+
+</body>
+</html>
