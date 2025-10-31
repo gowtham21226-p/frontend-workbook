@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Portfolio Web Application: Skills, Projects, and Recommendations Showcase</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        /* Task 1: Styled Name */
+        .top-left-name {
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-size: 24px;
+            font-weight: bold;
+            color: #1a73e8;
+        }
+
+        /* Task 2: Nav Bar */
+        nav {
+            background-color: #f5f5f5;
+            padding: 10px;
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: black;
+            font-size: 18px;
+        }
+        nav a:hover {
+            font-weight: bold;
+            text-decoration: underline;
+            color: #1a73e8;
+        }
+
+        /* Task 3: About Me */
+        .about-me {
+            margin: 80px 20px 20px 20px;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .about-me img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #1a73e8;
+        }
+
+        /* Task 4: Skills */
+        .skills {
+            margin: 20px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .skill {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 80px;
+        }
+        .skill img {
+            width: 50px;
+            height: 50px;
+        }
+
+        /* Task 5: Projects */
+        .projects {
+            margin: 20px;
+        }
+        .project {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        /* Task 6: Recommendations */
+        .recommendations {
+            margin: 20px;
+        }
+        .recommendation {
+            border: 1px dashed #1a73e8;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        /* Task 8: Home icon */
+        .home-icon {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        /* Popup */
+        .popup {
+            display: none;
+            position: fixed;
+            top: 40%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            padding: 20px;
+            border: 2px solid #1a73e8;
+            background-color: white;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body>
+    <!-- Task 1: Name -->
+    <div class="top-left-name">PANIGRAHI RAJESH</div>
+
+    <!-- Task 2: Nav Bar -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Project Details</a>
+        <a href="#skills">Skills</a>
+        <a href="#recommendations">Recommendations</a>
+    </nav>
+
+    <!-- Task 3: About Me -->
+    <section id="about" class="about-me">
+        <img src="profile.jpg" alt="Profile Picture">
+        <div>
+            <h2>PANIGRAHI RAJESH</h2>
+            <p>I am a passionate learner with expertise in web development, AI, and data analysis. I enjoy building interactive applications and exploring innovative technologies.</p>
+        </div>
+    </section>
+
+    <!-- Task 4: Skills -->
+    <section id="skills" class="skills">
+        <div class="skill">
+            <img src="html_logo.png" alt="HTML">
+            <span>HTML</span>
+        </div>
+        <div class="skill">
+            <img src="css_logo.png" alt="CSS">
+            <span>CSS</span>
+        </div>
+        <div class="skill">
+            <img src="js_logo.png" alt="JavaScript">
+            <span>JavaScript</span>
+        </div>
+        <div class="skill">
+            <img src="python_logo.png" alt="Python">
+            <span>Python</span>
+        </div>
+        <div class="skill">
+            <img src="react_logo.png" alt="React">
+            <span>React</span>
+        </div>
+    </section>
+
+    <!-- Task 5: Projects -->
+    <section id="projects" class="projects">
+        <div class="project">
+            <h3>Project 1: Portfolio Website</h3>
+            <p>Created a responsive portfolio website using HTML, CSS, and JavaScript to showcase skills and projects.</p>
+        </div>
+        <div class="project">
+            <h3>Project 2: AI Chatbot</h3>
+            <p>Developed an AI-based chatbot using Python and NLP techniques to assist with customer queries.</p>
+        </div>
+        <div class="project">
+            <h3>Project 3: Data Dashboard</h3>
+            <p>Built an interactive data visualization dashboard using React and Chart.js to display analytics insights.</p>
+        </div>
+    </section>
+
+    <!-- Task 6: Recommendations -->
+    <section id="recommendations" class="recommendations">
+        <div class="recommendation">"Excellent work on the AI project!" - Mentor</div>
+        <div class="recommendation">"Very creative portfolio website!" - Peer</div>
+        <div class="recommendation">"Strong data visualization skills." - Instructor</div>
+        <button onclick="addRecommendation()">Add Recommendation</button>
+    </section>
+
+    <!-- Task 8: Home Icon -->
+    <div class="home-icon" onclick="scrollToTop()">🏠</div>
+
+    <!-- Task 9: Popup -->
+    <div class="popup" id="popup">Thank you for leaving a recommendation!</div>
+
+    <script>
+        // Scroll to top for home icon
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Task 7: Add new recommendation
+        function addRecommendation() {
+            const recs = document.getElementById('recommendations');
+            const newRec = document.createElement('div');
+            newRec.className = 'recommendation';
+            newRec.textContent = '"This is a new recommendation." - Reviewer';
+            recs.appendChild(newRec);
+
+            // Show popup
+            const popup = document.getElementById('popup');
+            popup.style.display = 'block';
+            setTimeout(() => popup.style.display = 'none', 3000);
+        }
+    </script>
+</body>
+</html>
