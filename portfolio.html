@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    nav {
+        top:0;
+        left:0;
+        right:0;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        background-color: white;
+        position: fixed;
+        z-index: 1000;
+        width: 100%;
+        height: 8vh;
+    }
+    body{
+        margin: 0;
+        background-image: url('flat-lay-workstation-with-copy-space-laptop.jpg');
+        background-size: cover;
+        background-position: center;
+        max-width: 100%;
+    }
+    .sel,.edu,.exp{
+        background-color: white;
+        border:none;
+        cursor:pointer;
+    }
+    .raj{
+        padding: 20px;
+        background-color: none;
+        display: flex; 
+        font-family: Bodoni MT;
+        color: red;
+        font-size: 35px;
+        font-weight: bold;    
+    }
+    .ski,.educate,.experience{
+        color:orange;
+        padding: 20px 0px;
+        font-size: 30px;
+        font-weight: bold;
+        text-decoration: none;
+        cursor: pointer;
+        display: flex;
+    }
+    .exp{
+        margin-right: 100px;
+    }
+    .edu,.sel{
+        margin-right: 100px;
+    }
+    .logo{
+        width: 75px;
+        height: 75px;
+        border-radius: 50%;
+        margin-left: 0px;
+    }
+    .brand{
+        display:flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 500px;
+    }
+    
+</style>
+<body>
+    <nav>
+    <div class="brand">
+    <h1 class="raj">HACKER RAJ</h1>
+    <img src="image.png" alt="logo" class="logo">
+    </div>
+    <a href="" class="ski">Skills</a>
+    <select class="sel"></select>
+    <a href="" class="educate">Education</a>
+    <select class="edu"></select>
+    <a href="" class="experience">Experience</a>
+    <select class="exp"></select>
+    </nav>
+    <div class="box">
+        <h1>Welcome to portfolio</h1>
+    </div>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+<style>
+    body {
+      background-image: url('japan-background-digital-art.jpg');
+      background-size: cover;
+      background-position: center;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .box{
+        max-width: 600px;
+        margin: 50px auto;
+        background-color: rgba(0, 0, 0, 0.85);
+        padding: 30px 40px;
+        border-radius: 10px;
+        color: white;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    }
+    .box1{
+        max-width: 660px;
+        margin: 50px auto;
+        background-color: rgba(0, 0, 0, 0.85);
+        padding: 5px 8px;
+        border-radius: 10px;
+        color: white;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    }
+    button{
+        color:white;
+        background-color: #4CAF50;
+        border: none;
+        padding: 10px 20px;
+        text-align: center;
+    }
+    h1 {
+      text-align: center;
+      color: #eafa0d;
+      margin-top: 40px;
+    }
+     h3 {
+      color: #ff4c4c;
+      margin-bottom: 10px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    select,
+    textarea,
+    input[type="file"] {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+      border: none;
+      outline: none;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    .gender-options,
+    .language-options {
+      margin-bottom: 15px;
+    }
+
+    .gender-options input,
+    .language-options input {
+      margin-right: 5px;
+    }
+
+    button {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        margin: 20px;
+        padding: 20px;
+      }
+    }
+</style>
+<body>
+    <div class="box1">
+        <h1>Student Information</h1>
+    </div>
+    <div class="box">
+        <form action="https://newerp.kluniversity.in">
+        <h3 style="color: red;">Personal Information</h3>
+        <Label for="name">Name:</Label>
+        <input type="text" id="name" name="name" required placeholder="enter your name">
+        <br><br>
+        <Label for="gn">Gender:</Label>
+        <input type="radio" id="radio" name="gn" value="M">Male
+        <input type="radio" id="radio" name="gn" value="F">Female
+        <br><br>
+        <Label for="email">Email:</Label>
+        <input type="email" id="email" name="email" required placeholder="enter your email">
+        <br><br>
+        <Label for="Contact">Contact:</Label>
+        <input type="tel" id="contact" name="contact" pattern=[0-9]{10} required placeholder="enter your contact number">
+        <br><br>
+        <Label for="dob">Date of Birth</Label>
+        <input type="date" id="dob" name="dob" required>
+        <br><br>
+        <Label for="address">Address:</Label>
+        <textarea rows="4"></textarea>
+        <h3>Academic Details</h3>
+        <Label for="Branch">Branch:</Label>
+        <select id="branch" name="branch">select your branch
+            <option value="" disabled selected>Select your branch</option>
+            <option value="CSE">CSE</option>
+            <option value="ECE">ECE</option>
+            <option value="ME">ME</option>
+            <option value="CE">CE</option>
+            <option value="EE">EE</option>
+        </select>
+        <br><br>
+        <Label for="Languages known">Languages Known:</Label><br>
+        <input type="checkbox" id="lang1" name="lang" value="English">English<br>
+        <input type="checkbox" id="lang2" name="lang" value="Hindi">Hindi<br>
+        <input type="checkbox" id="lang3" name="lang" value="Telugu">Telugu<br>
+        <input type="checkbox" id="lang4" name="lang" value="Other">Other
+        <br><br>
+        <Label for="resume">Upload Resume</Label>
+        <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx"><br><br>
+        <button>Submit</button>
+    </form>
+</div>
+</body>
+</html>
