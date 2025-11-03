@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    nav{
+        background-color: red;
+        padding: 20px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .img{
+        width: 300px;
+        border-radius: 5px;
+    }
+    .title{
+        margin-right: 0px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        color:white;
+    }
+    
+    .links{
+        gap: 20px;
+        display: flex;
+        justify-content: space-around;
+    }
+    body{
+        margin:0;
+    }
+    @media(max-width: 600px) {
+        .nav{
+            flex-direction: column;
+            text-align: center;
+        }
+    }
+    .home,.about,.sign{
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+    }
+</style>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="img.jpg" alt="Logo" class="img">
+        </div>
+        <div class="title">
+            <h1 class="h">Learning management system</h1>
+        </div>
+        <div class="links">
+        <a href="#" class="home">Home</a>
+        <a href="#" class="about">About us</a>
+        <a href="#" class="sign">Sign In/Sign Up</a>
+        </div>
+    </nav>
+</body>
+</html>
